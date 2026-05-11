@@ -1,9 +1,3 @@
-```
-╔══════════════════════════════════════════════════════════════╗
-║      >> SYSTEM BOOT... LOADING UMER_AZAM.EXE... DONE ✓      ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Umer+Azam+%F0%9F%91%8B;Cybersecurity+%26+Data+Engineer;Threat+Hunter+%7C+Pipeline+Builder;Always+Learning.+Always+Securing.)](https://github.com/umerazam)
@@ -17,10 +11,10 @@
 ---
 
 ```
-$ whoami
+$ who am I
 > umer_azam
 
-$ cat about.txt
+$ about.txt
 > Role   : Cybersecurity & Data Engineer
 > Focus  : Threat defence, ETL pipelines & cloud infrastructure
 > Stack  : Python · SQL · Java · R
