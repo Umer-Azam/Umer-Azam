@@ -45,14 +45,6 @@ I enjoy solving problems, exploring new technologies, and building practical sol
 - Software Development
 - Cloud Computing
 
-## Currently Working On
-
-- Strengthening my Python programming skills
-- Developing SQL and database knowledge
-- Preparing for the Microsoft Power BI Data Analyst certification
-- Building a practical technical portfolio
-- Exploring AI-powered business solutions
-
 ## Education
 
 **Wilfrid Laurier University**
@@ -75,7 +67,7 @@ I enjoy solving problems, exploring new technologies, and building practical sol
 
 ## Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/umerazam)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umerazzam/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/umerazam)
 
 ---
