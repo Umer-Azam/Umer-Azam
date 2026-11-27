@@ -1,100 +1,83 @@
-<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Umer+Azam+%F0%9F%91%8B;Cybersecurity+%26+Data+Engineer;Threat+Hunter+%7C+Pipeline+Builder;Always+Learning.+Always+Securing.)](https://github.com/umerazam)
+# Hi, I'm Umer Azam 👋
 
-[![Cybersecurity](https://img.shields.io/badge/-%F0%9F%94%90_Cybersecurity-0D1117?style=flat-square&labelColor=00D9FF&color=0D1117)](https://github.com/umerazam)
-[![Data Engineering](https://img.shields.io/badge/-%F0%9F%93%A1_Data_Engineering-0D1117?style=flat-square&labelColor=00D9FF&color=0D1117)](https://github.com/umerazam)
-[![Cloud & Infra](https://img.shields.io/badge/-%E2%98%81%EF%B8%8F_Cloud_%26_Infra-0D1117?style=flat-square&labelColor=00D9FF&color=0D1117)](https://github.com/umerazam)
+I'm a university student at Wilfrid Laurier University with an interest in technology, data analytics, cybersecurity, and business consulting.
 
-</div>
+I enjoy solving problems, exploring new technologies, and building practical solutions that connect business and technology.
 
----
+## About Me
 
-```
-$ who am I
-> umer_azam
+- 🎓 Major in Criminology and Policing
+- 💻 Minor in Computer Science
+- 📍 Based in Ontario, Canada
+- 📊 Preparing for Microsoft PL-300 Certification
+- 🎯 Expected graduation: September 2027
+- 🌱 Continuously developing my technical and analytical skills
 
-$ about.txt
-> Role   : Cybersecurity & Data Engineer
-> Focus  : Threat defence, ETL pipelines & cloud infrastructure
-> Stack  : Python · SQL · Java · R
-> Goal   : Secure systems. Engineer data. Build things that matter.
-> Status : [ONLINE] — always learning, always building
-```
+## Technical Skills
 
----
+### Programming Languages
 
-## `> interests.log --tail`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
 
-```
-[>>] Cybersecurity & Threat Analysis
-[>>] Data Engineering & ETL Architecture
-[>>] Business Intelligence & Analytics
-[>>] Cloud Security & Containerization
-```
+### Data Analytics & Business Intelligence
 
----
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 
-## `> tech_stack --all`
+### Development Tools
 
-**Languages**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat&logo=eclipseide&logoColor=white)
 
-[![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=00D9FF)](https://github.com/umerazam)
-[![Java](https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=00D9FF)](https://github.com/umerazam)
-[![SQL](https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=postgresql&logoColor=00D9FF)](https://github.com/umerazam)
-[![R](https://img.shields.io/badge/R-111827?style=for-the-badge&logo=r&logoColor=00D9FF)](https://github.com/umerazam)
+## Areas of Interest
 
-**Frameworks & Tools**
+- Data Analytics and Business Intelligence
+- Cybersecurity and Risk Management
+- Business and Technology Consulting
+- Data Engineering
+- Artificial Intelligence and Automation
+- Software Development
+- Cloud Computing
 
-[![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00D9FF)](https://github.com/umerazam)
-[![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00D9FF)](https://github.com/umerazam)
-[![Excel](https://img.shields.io/badge/Excel-0D1117?style=for-the-badge&logo=microsoftexcel&logoColor=00D9FF)](https://github.com/umerazam)
-[![PowerBI](https://img.shields.io/badge/PowerBI-0D1117?style=for-the-badge&logo=powerbi&logoColor=00D9FF)](https://github.com/umerazam)
+## Currently Working On
 
-**Databases**
+- Strengthening my Python programming skills
+- Developing SQL and database knowledge
+- Preparing for the Microsoft Power BI Data Analyst certification
+- Building a practical technical portfolio
+- Exploring AI-powered business solutions
 
-[![MySQL](https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=00D9FF)](https://github.com/umerazam)
-[![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=00D9FF)](https://github.com/umerazam)
-[![SQL Server](https://img.shields.io/badge/SQL_Server-111827?style=for-the-badge&logo=microsoftsqlserver&logoColor=00D9FF)](https://github.com/umerazam)
+## Education
 
-**Cloud & Infrastructure**
+**Wilfrid Laurier University**
 
-[![AWS](https://img.shields.io/badge/AWS-1A1A2E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)](https://github.com/umerazam)
-[![Azure](https://img.shields.io/badge/Azure-1A1A2E?style=for-the-badge&logo=microsoftazure&logoColor=00D9FF)](https://github.com/umerazam)
-[![Docker](https://img.shields.io/badge/Docker-1A1A2E?style=for-the-badge&logo=docker&logoColor=2496ED)](https://github.com/umerazam)
+- Major: Criminology and Policing
+- Minor: Computer Science
+- Expected Graduation: September 2027
 
----
+## Certifications
 
-## `> github_stats --verbose`
+| Certification | Status |
+|---|---|
+| Microsoft Certified: Power BI Data Analyst Associate (PL-300) | In Progress |
 
-<div align="center">
+## GitHub Statistics
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=umerazam&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&ring_color=00D9FF" />
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umerazam&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=umerazam&show_icons=true&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=umerazam&theme=dark&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=umerazam&layout=compact&hide_border=true)
 
-</div>
+## Connect With Me
 
----
-
-## `> connect --secure`
-
-```
-┌──────────────────────────────────────────────────────┐
-│  📧  umerazam@email.com                               │
-│  💼  linkedin.com/in/umerazam                         │                  
-└──────────────────────────────────────────────────────┘
-```
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/umerazam)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/umerazam)
 
 ---
 
-```
-[ ★ Securing the network. Engineering the future. Always building. ]
-```
-
-<div align="center">
-
-[![Visitor Count](https://komarev.com/ghpvc/?username=umerazam&color=00D9FF&style=flat-square&label=PROFILE+VIEWS)](https://github.com/umerazam)
-
-</div>
+Always learning, solving problems, and building meaningful solutions.
